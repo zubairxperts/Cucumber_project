@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<testsuite name="Cucumber" time="21.024" tests="9" skipped="0" failures="2" errors="0" timestamp="2026-12-28T04:29:10.006Z">
+  <testcase classname="To valid cart module" name="To user click cart button" time="3.97">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When To use click cart button...............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality" name="To validate with valid username and valid password" time="5.78">
+    <failure type="TypeError" message="Cannot read properties of undefined (reading 'screenshot')"><![CDATA[TypeError: Cannot read properties of undefined (reading 'screenshot')
+    at AllureCucumberWorld.<anonymous> (C:\Users\zubai\Documents\Workspace\Cucumber_IPT\tests\steps\hooks.ts:28:42)]]></failure>
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When To user enter valid username and password..............................passed
+Then To user click login button.............................................passed
+And To user click a product.................................................failed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality" name="To validate with error username name password" time="0.664">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When To use enter error username and password...............................passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.1" time="0.735">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "standard_user" and password "secret_sauce".....passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.2" time="0.67">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "locked_out_user" and password "secret_sauce"...passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.3" time="0.855">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "problem_user" and password "secret_sauce"......passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.4" time="5.652">
+    <failure type="TypeError" message="Cannot read properties of undefined (reading 'screenshot')"><![CDATA[TypeError: Cannot read properties of undefined (reading 'screenshot')
+    at AllureCucumberWorld.<anonymous> (C:\Users\zubai\Documents\Workspace\Cucumber_IPT\tests\steps\hooks.ts:28:42)]]></failure>
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "performance_glitch_user" and password "secret_sauce"..passed
+Then To user click login button.............................................failed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.5" time="0.649">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "error_user" and password "secret_sauce"........passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate Login functionality with all data" name="To validate login function with valid and invalid test data - #1.6" time="0.756">
+    <system-out><![CDATA[Given To user launch chrome browser.........................................passed
+When to user enter username "visual_user" and password "secret_sauce".......passed
+Then To user click login button.............................................passed]]></system-out>
+  </testcase>
+</testsuite>

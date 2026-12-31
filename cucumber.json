@@ -1,0 +1,27 @@
+{
+    "default": {
+        "dryRun":false,
+        "formatOptions": {
+            "snippetInterface": "aysnc-await"
+        },
+        "paths": [
+            "tests/features/**/*.feature"
+        ],
+        "require": [
+            "tests/steps/**/*.ts"
+        ],
+        "requireModule": [
+            "tsx/cjs"
+        ],
+        "format": [
+            "progress",
+            "html:reports/cucumber_report.html",
+            "json:reports/cucumber_report.json",
+            "junit:reports/cucumber_report.xml",
+            "allure-cucumberjs/reporter"
+        ]
+ 
+
+      
+    }
+}
